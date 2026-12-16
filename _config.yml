@@ -1,0 +1,5 @@
+title: Mainstay Tower
+url: "https://artdov.github.io"
+baseurl: "/mainstay-tower-legal"
+markdown: kramdown
+exclude: [README.md]
