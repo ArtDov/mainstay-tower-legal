@@ -2,11 +2,11 @@
 layout: default
 title: Privacy Policy
 permalink: /privacy/
-updated: December 16, 2026
-intro: How Mainstay Tower saves your progress, shows ads and handles requests for help.
+updated: December 17, 2026
+intro: How Mainstay Tower saves your progress and shares data with Yandex for ads and analytics.
 ---
 
-ArtDov, the developer of Mainstay Tower in Belarus, provides this notice for the Android game (`mechanisms.tangle.game`). You can play without creating a player account. For privacy questions or requests, email [artdovtech@gmail.com](mailto:artdovtech@gmail.com).
+ArtDov, the developer of Mainstay Tower in Belarus, provides this notice for the Android game (`mechanisms.tangle.game`). You can play without creating a player account. For privacy questions, email [artdovtech@gmail.com](mailto:artdovtech@gmail.com).
 
 ## Your game progress
 
@@ -22,6 +22,16 @@ In version 1.13 the game sends a **no-consent signal** to the SDK, disables the 
 
 Yandex describes its processing, retention, international transfers and privacy controls in the [Yandex Privacy Policy](https://yandex.com/legal/confidential/en/). See also [Yandex Mobile Ads data safety information](https://ads.yandex.com/helpcenter/en/dev/android/app-privacy-android). If you visit an advertiser's website or app, its own privacy policy applies.
 
+## Analytics and diagnostics through AppMetrica
+
+The Yandex advertising SDK uses **AppMetrica**, a Yandex analytics service. When the SDK runs, it automatically sends data from your device to Yandex. This can happen before an ad appears, even if you never tap an ad.
+
+- **Identifiers.** AppMetrica sends identifiers such as the Android App Set ID and identifiers it assigns to your device or game installation. These help Yandex distinguish installations, analyse sessions and measure ad performance.
+- **Device and app details.** Yandex receives information such as your device model and manufacturer, Android version, language and region settings, and screen resolution. It uses these details for advertising and analytics.
+- **Diagnostics and crash reports.** AppMetrica may send technical performance data and details of a crash, such as the sequence of code calls leading up to it. These reports help Yandex investigate errors and assess reliability.
+
+The game has no switch to turn off this automatic collection. The advertising and location settings described above do not disable AppMetrica. For more details, see [AppMetrica's data safety information](https://appmetrica.yandex.com/docs/en/data-security/google-data-safety).
+
 ## Support and other recipients
 
 If you contact us, we receive your email address, your message and any files you choose to send. We use them to answer your request and investigate the issue. Please avoid sending passwords or payment information. Our email provider processes that correspondence. We may disclose information when required by law or when necessary to protect legal rights.
@@ -32,13 +42,13 @@ Google Play processes store activity under [Google's Privacy Policy](https://pol
 
 Local progress remains on the device until overwritten or removed. We keep support correspondence for as long as needed to resolve your request and handle related follow-up, or longer if required by law or necessary for a legal claim. We then delete it or remove identifying details. Clearing local data does not delete records already held by service providers.
 
-Providers may process data outside your country, where privacy laws can differ. Yandex states that its SDK encrypts user data in transit using HTTPS/TLS. No method of storage or transmission is completely secure.
+Providers may process data outside your country, where privacy laws can differ. Yandex states that both Yandex Mobile Ads and AppMetrica encrypt data in transit. No method of storage or transmission is completely secure.
 
 ## Your choices and rights
 
-You can manage advertising preferences in Android's privacy settings. Depending on where you live, you may have the right to access, correct, delete or obtain a copy of your information, object to or restrict processing, withdraw consent where applicable, or complain to a data protection authority.
+You can manage advertising preferences in Android's privacy settings. These preferences do not stop all data collection. For information about data Yandex controls, see the [Yandex Privacy Policy](https://yandex.com/legal/confidential/en/).
 
-To make a request, email [artdovtech@gmail.com](mailto:artdovtech@gmail.com) with the name of the game and a description of your request. We may ask for the minimum information needed to verify it. For data Yandex controls directly, you can also use the contact options in its privacy policy.
+Depending on where you live, you may have rights to access, correct or erase your data, obtain a copy, object to or restrict processing, withdraw consent where applicable, or complain to a data protection authority. Nothing in this policy limits those rights.
 
 ## Children
 
